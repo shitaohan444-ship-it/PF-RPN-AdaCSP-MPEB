@@ -1,11 +1,5 @@
 # Awakening Self-Prompting and Multi-Prototype Specialization for Cross-Domain Prompt-Free Region Proposal Generation
 
-**Shitao Han, Qiaosheng Zhang\***
-
-School of Computer Engineering, Jiangsu Ocean University
-
-\* Corresponding author.
-
 > **Status: Under review at *Neurocomputing***. Source code, configs and evaluation scripts are released; full training checkpoints will be released upon acceptance.
 
 This repository is the official implementation of our paper, built on the [PF-RPN](https://github.com/tangqh03/PF-RPN) (Prompt-Free Universal Region Proposal Network, CVPR 2026) codebase (MMDetection 3.3.0).
@@ -173,17 +167,6 @@ python tools/probe_43_coco_supp.py  # MPEB scale-specialization supplement scan
 - **3-seed protocol**: `ours_adacsp_mpebv3_difflr_3ep_s{42,43,44}.py` (and `s2_twostage_s{42,43,44}.py`) reproduce the paper's 3-seed results; the seed is encoded in each config file.
 - **Protocol conventions**: CD-FSOD 5-domain ARs excludes ArTaxOr (single-small-GT lottery subset); ODinW13 `ARs(8)`/`ARm(11)`/`ARl(13)` skip subsets without GT at that scale; single-class prompt-free `object` queries, `max_per_img=900`.
 - **Checkpoint release**: full training weights will be released upon acceptance. Until then, the checkpoint paths in the probes are placeholders that match the shipped configs' `out_dir`/`work_dir` names (historical experiment directory names are recorded in the config headers).
-
-## Citation
-
-```bibtex
-@article{han2026adacsp,
-  title={Awakening Self-Prompting and Multi-Prototype Specialization for Cross-Domain Prompt-Free Region Proposal Generation},
-  author={Han, Shitao and Zhang, Qiaosheng},
-  journal={Neurocomputing (under review)},
-  year={2026}
-}
-```
 
 ## License
 
