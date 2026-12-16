@@ -1,0 +1,11 @@
+# Weights, datasets, logs and caches (never committed)
+*.pth
+*.ckpt
+*.pkl
+data/
+checkpoints/
+work_dirs/
+experiments/
+*.log
+__pycache__/
+*.pyc
